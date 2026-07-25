@@ -1,0 +1,25 @@
+.flight-search {
+  padding: 24px;
+}
+.flight-search-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 100px auto;
+  gap: 16px;
+  align-items: end;
+}
+.flight-search .field {
+  margin-bottom: 0;
+}
+.flight-search-submit {
+  height: 44px;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .flight-search-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .flight-search-submit {
+    grid-column: 1 / -1;
+  }
+}

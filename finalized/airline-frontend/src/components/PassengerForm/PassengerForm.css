@@ -1,0 +1,51 @@
+.passenger-form {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.passenger-form-title {
+  font-size: 17px;
+  margin-bottom: 18px;
+  color: var(--accent);
+}
+.passenger-form-subtitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin: 20px 0 12px;
+}
+.passenger-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 16px;
+}
+.passenger-addons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px 16px;
+  align-items: end;
+}
+.addon-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text);
+  padding: 8px 10px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.addon-checkbox input {
+  accent-color: var(--accent);
+}
+.addon-select {
+  margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+  .passenger-form-grid,
+  .passenger-addons {
+    grid-template-columns: 1fr 1fr;
+  }
+}

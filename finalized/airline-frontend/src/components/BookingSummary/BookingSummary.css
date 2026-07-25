@@ -1,0 +1,72 @@
+.booking-summary-section {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.booking-summary-section h3 {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.booking-summary-flight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.booking-summary-code {
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 600;
+}
+.booking-summary-muted {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.booking-summary-route {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+}
+.booking-summary-passenger {
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+.booking-summary-passenger:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+.booking-summary-passenger-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.booking-summary-addons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.booking-summary-fare-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.booking-summary-total {
+  border-top: 1px solid var(--border);
+  margin-top: 6px;
+  padding-top: 14px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+}
+.booking-summary-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}

@@ -1,0 +1,32 @@
+.booking-page {
+  padding: 40px 24px 80px;
+  max-width: 860px;
+}
+.booking-page-header {
+  margin-bottom: 28px;
+}
+.booking-page-header h2 {
+  font-size: 28px;
+  margin: 10px 0 6px;
+}
+.booking-page-sub {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.booking-page-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+.booking-error {
+  padding: 60px 24px;
+  text-align: center;
+}
+.booking-submit-error {
+  margin-bottom: 12px;
+}
+.booking-progress {
+  color: var(--accent);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
